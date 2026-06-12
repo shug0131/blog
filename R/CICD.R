@@ -24,7 +24,7 @@ clean_text_for_spellcheck <- function(file) {
 # Get all .qmd files
 qmd_files <- list.files(pattern = ".*\\.qmd$", recursive = TRUE)
 # Get specific file to check
-file <- qmd_files[83]
+file <- qmd_files[88]
 # Run spell check per file while ignoring code chunks
 
 spell_check_results <- lapply(qmd_files, function(file) {
