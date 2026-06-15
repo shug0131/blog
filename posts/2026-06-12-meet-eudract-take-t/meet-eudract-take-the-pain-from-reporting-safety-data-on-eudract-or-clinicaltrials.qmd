@@ -21,7 +21,33 @@ long_slug <- "2026-06-12-meet-eudract-take-t"
 
 <!--------------- post begins here ----------------->
 
-Hello World  How can I preview
+## Introduction
+
+The motivation for clinical trial registries is strong. Putting participants through a clinical trial, but then leaving unfavourable result unpublished, is ethically wrong. Hence the current requirements of journals and most funders of clinical trials to register a trial once it commences, as requirement for future publication is an effective way to make the existence of a trial public. The subsequent requirement to report the results is also commendable, if less enforcible.  Two commonly used such registries are EudraCt and ClinicalTrials. The interface for reporting trials is a challenge from many perspectives however. 
+
+Safety reporting is required, and if done by hand may require the entry of 1000s of cells of data for each preferred term that is observed in the trial. 
+
+
+
+## Description
+
+Back in 2019  we developed a basic tool that automatically created an XML file suitable for upload into EudraCT. With funding from NIHR for improving trial efficiency this was turned into an R package released on CRAN with a high quality of testing and documentation (https://eudract-tool.medschl.cam.ac.uk/) .  
+
+Scripts for other statstical software packages, SAS and stata, were also provided but have not been actively developed any further. 
+
+Over time further feature request were added, including the clinicaltrial.gov equivalent, and creating some standard reporting outputs, meant for papers and statistical reports.
+
+The format of the input data was originally constrained to be a data set with a fixed set of variable names and content. Although nothing unusual was being demanded here, the details were somewhat arbitrary.  So in late 2025 the package developer was contacted by Pharmavers, for potential inlcusion, but with the suggestion to make AdAM/SDTM input possible, which was a great suggestion.
+
+## Worked example
+
+Component data.tables
+
+show the XML file for upload
+
+Nice Reporting tables and dot plot.
+
+
 
 <!--------------- appendices go here ----------------->
 
