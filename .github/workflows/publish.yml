@@ -3,7 +3,7 @@ name: Quarto Publish
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, eudract]
 
 jobs:
   build-deploy:
