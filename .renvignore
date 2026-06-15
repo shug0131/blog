@@ -1,0 +1,7 @@
+posts/
+media/
+.github/
+.git/
+_site/
+.quarto/
+inst/
